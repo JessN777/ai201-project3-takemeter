@@ -1,0 +1,112 @@
+{
+  "labels": [
+    "analysis",
+    "hot_take",
+    "reaction",
+    "recommendation"
+  ],
+  "baseline_model": "Groq llama-3.3-70b-versatile zero-shot (numbers are example output until rerun with a real key)",
+  "fine_tuned_model": "distilbert-base-uncased (example output until rerun in Colab)",
+  "baseline": {
+    "accuracy": 0.543859649122807,
+    "per_class": {
+      "analysis": {
+        "precision": 0.5333333333333333,
+        "recall": 0.5714285714285714,
+        "f1": 0.5517241379310344
+      },
+      "hot_take": {
+        "precision": 0.4375,
+        "recall": 0.4666666666666667,
+        "f1": 0.45161290322580644
+      },
+      "reaction": {
+        "precision": 0.5714285714285714,
+        "recall": 0.5333333333333333,
+        "f1": 0.5517241379310344
+      },
+      "recommendation": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6153846153846154,
+        "f1": 0.64
+      }
+    },
+    "confusion_matrix": [
+      [
+        8,
+        4,
+        1,
+        1
+      ],
+      [
+        4,
+        7,
+        3,
+        1
+      ],
+      [
+        2,
+        3,
+        8,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        8
+      ]
+    ]
+  },
+  "fine_tuned": {
+    "accuracy": 0.7543859649122807,
+    "per_class": {
+      "analysis": {
+        "precision": 0.7333333333333333,
+        "recall": 0.7857142857142857,
+        "f1": 0.7586206896551724
+      },
+      "hot_take": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666
+      },
+      "reaction": {
+        "precision": 0.7333333333333333,
+        "recall": 0.7333333333333333,
+        "f1": 0.7333333333333333
+      },
+      "recommendation": {
+        "precision": 0.9166666666666666,
+        "recall": 0.8461538461538461,
+        "f1": 0.8799999999999999
+      }
+    },
+    "confusion_matrix": [
+      [
+        11,
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        10,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        11,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        11
+      ]
+    ]
+  }
+}
